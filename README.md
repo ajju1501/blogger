@@ -1,5 +1,5 @@
 # Blogora — React + Vite Blog Starter
-
+(React all challenges)
 A minimal blog application scaffolded with Vite and React. This README explains how to install, run, and explore the project structure and basic flow.
 
 **Requirements**
